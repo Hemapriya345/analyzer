@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { View, Text, StyleSheet, TouchableOpacity, TextInput, FlatList, Alert, ActivityIndicator } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
-const API_KEY = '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';
+const API_KEY = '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';
 const API_URL = 'https://openrouter.ai/api/v1/chat/completions';
 
 export default function AIMentorScreen({ onBack }){
